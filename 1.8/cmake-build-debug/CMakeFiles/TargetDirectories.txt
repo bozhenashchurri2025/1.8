@@ -1,0 +1,3 @@
+/Users/bizhashchur/Desktop/1.8/cmake-build-debug/CMakeFiles/1_8.dir
+/Users/bizhashchur/Desktop/1.8/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/bizhashchur/Desktop/1.8/cmake-build-debug/CMakeFiles/rebuild_cache.dir
